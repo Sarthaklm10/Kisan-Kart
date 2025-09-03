@@ -1,0 +1,460 @@
+/* Clean, Simple Navbar Styles - Responsive Design */
+.navbar {
+  font-family: "Poppins", sans-serif;
+  width: 100%;
+  min-height: 80px;
+  background-color: lightgreen;
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-sizing: border-box;
+  max-width: 100vw;
+  overflow: hidden;
+}
+
+.navbar-logo {
+  flex-shrink: 0;
+  text-decoration: none;
+  margin-right: 15px;
+}
+
+.kklogo {
+  height: 60px;
+  width: 60px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-image: url("/images/KISAN_KART.png");
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+.kklogo:hover {
+  transform: scale(1.05);
+}
+
+.navcontent {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.uppercontent {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 15px;
+  flex-wrap: wrap;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+/* Location Section */
+.location-wrapper {
+  text-decoration: none;
+  flex-shrink: 1;
+  min-width: 0;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 8px 12px;
+  border-radius: 20px;
+  transition: background 0.3s ease;
+  min-width: 0;
+  max-width: 200px;
+}
+
+.location:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.loclogo {
+  font-size: 18px;
+  margin-right: 8px;
+  color: #333;
+  flex-shrink: 0;
+}
+
+.currentlocation {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.currentLocationtext {
+  font-size: 12px;
+  color: #666;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.currentlocationlive {
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Search Bar */
+.searchbar {
+  flex: 1;
+  max-width: 400px;
+  min-width: 200px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  background: white;
+  border-radius: 25px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+#searchInput {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  padding: 0 50px 0 15px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-family: "Poppins", sans-serif;
+}
+
+.searchbutton {
+  height: 100%;
+  border: none;
+  background-color: transparent;
+  position: absolute;
+  right: 15px;
+  font-size: 18px;
+  color: #666;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.searchbutton:hover {
+  color: #333;
+}
+
+/* Navbar Actions */
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  min-width: 0;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 8px 10px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: inherit;
+  min-width: 60px;
+  min-height: 60px;
+  position: relative;
+}
+
+.logo a {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+}
+
+.logo:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+.logodiv {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+}
+
+.logotext {
+  font-size: 12px;
+  font-weight: 600;
+  color: #333;
+  text-align: center;
+}
+
+.fa-solid {
+  font-size: 18px;
+  color: #333;
+}
+
+.fa-cart-shopping {
+  font-size: 20px;
+}
+
+/* Cart Quantity Badge */
+.cartQuantity {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: #ff4757;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Google Translate Container */
+.translate-container {
+  flex-shrink: 0;
+  margin-left: 10px;
+}
+
+#google_translate_element {
+  transform: scale(0.8);
+  transform-origin: top right;
+}
+
+/* Responsive Design - Mobile First Approach */
+@media (max-width: 768px) {
+  .navbar {
+    min-height: 12vh;
+    padding: 10px 8px;
+  }
+
+  .kklogo {
+    height: 45px;
+    width: 45px;
+  }
+
+  .uppercontent {
+    flex-direction: column;
+    gap: 8px;
+    align-items: stretch;
+  }
+
+  .location-wrapper {
+    order: 1;
+    width: 100%;
+  }
+
+  .location {
+    max-width: none;
+    width: 100%;
+    padding: 6px 10px;
+  }
+
+  .searchbar {
+    order: 2;
+    max-width: none;
+    width: 100%;
+    min-width: 0;
+    height: 35px;
+  }
+
+  .navbar-actions {
+    order: 3;
+    justify-content: space-around;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .logo {
+    flex: 1;
+    min-width: 65px;
+    max-width: 95px;
+    min-height: 50px;
+    padding: 6px 8px;
+  }
+
+  .translate-container {
+    order: 4;
+    margin: 0;
+    align-self: center;
+  }
+
+  #google_translate_element {
+    transform: scale(0.7);
+    transform-origin: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 8px 6px;
+    min-height: 10vh;
+  }
+
+  .kklogo {
+    height: 40px;
+    width: 40px;
+  }
+
+  .uppercontent {
+    gap: 6px;
+  }
+
+  .logotext {
+    font-size: 10px;
+  }
+
+  .fa-solid {
+    font-size: 14px;
+  }
+
+  .logo {
+    min-height: 48px;
+    padding: 5px 6px;
+  }
+
+  .searchbar {
+    height: 32px;
+  }
+
+  #searchInput {
+    font-size: 12px;
+    padding: 0 40px 0 10px;
+  }
+
+  .searchbutton {
+    font-size: 14px;
+    right: 10px;
+  }
+
+  .currentLocationtext {
+    font-size: 10px;
+  }
+
+  .currentlocationlive {
+    font-size: 12px;
+  }
+
+  .location {
+    padding: 4px 8px;
+  }
+
+  #google_translate_element {
+    transform: scale(0.6);
+    transform-origin: center;
+  }
+}
+
+@media (max-width: 360px) {
+  .navbar {
+    padding: 6px 4px;
+    min-height: 9vh;
+  }
+
+  .kklogo {
+    height: 38px;
+    width: 38px;
+  }
+
+  .logotext {
+    font-size: 9px;
+  }
+
+  .fa-solid {
+    font-size: 13px;
+  }
+
+  .logo {
+    min-height: 45px;
+    min-width: 60px;
+  }
+
+  .navbar-actions {
+    gap: 4px;
+  }
+
+  .currentLocationtext {
+    font-size: 9px;
+  }
+
+  .currentlocationlive {
+    font-size: 11px;
+  }
+
+  .searchbar {
+    height: 30px;
+  }
+
+  #searchInput {
+    font-size: 11px;
+    padding: 0 35px 0 8px;
+  }
+
+  .searchbutton {
+    font-size: 13px;
+    right: 8px;
+  }
+
+  .location {
+    padding: 3px 6px;
+  }
+
+  #google_translate_element {
+    transform: scale(0.55);
+    transform-origin: center;
+  }
+}
+
+/* Large screens */
+@media (min-width: 1200px) {
+  .navbar {
+    padding: 15px 30px;
+  }
+
+  .kklogo {
+    height: 70px;
+    width: 70px;
+  }
+
+  .searchbar {
+    max-width: 500px;
+  }
+
+  .logo {
+    min-width: 80px;
+    min-height: 70px;
+  }
+
+  .logotext {
+    font-size: 14px;
+  }
+
+  .fa-solid {
+    font-size: 20px;
+  }
+}

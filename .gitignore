@@ -1,0 +1,8 @@
+*.prettierrc.json
+.env
+node_modules/
+npm-debug.log
+dist/
+build/
+*.log
+data/
